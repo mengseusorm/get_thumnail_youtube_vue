@@ -1,0 +1,66 @@
+@import './base.css';
+
+/* Global App Styles - Optimized for Performance */
+#app {
+  font-weight: normal;
+  line-height: 1.6;
+  color: #2c3e50;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+/* Performance optimizations */
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  loading: lazy;
+}
+
+/* Smooth transitions for better UX */
+button, input {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Utility classes for consistent spacing */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Loading states */
+.loading {
+  opacity: 0.7;
+  cursor: not-allowed !important;
+}
+
+/* Accessibility improvements */
+button:focus,
+input:focus {
+  outline: 2px solid #42b883;
+  outline-offset: 2px;
+}
+
+/* Print styles */
+@media print {
+  .thumbnail-actions,
+  button {
+    display: none;
+  }
+}
+
+/* Reduced motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
